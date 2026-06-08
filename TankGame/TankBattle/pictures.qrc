@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>redTank_Score.png</file>
+        <file>greenTank.png</file>
+        <file>greenTank_Score.png</file>
+        <file>redTank.png</file>
+    </qresource>
+</RCC>
