@@ -1,3 +1,0 @@
-C:/Users/21065/Desktop/hahaha/QtCreator/TankGame/build/CMakeFiles/CMakeScratch/TryCompile-igqqlu/CMakeFiles/cmTC_5d6e5.dir
-C:/Users/21065/Desktop/hahaha/QtCreator/TankGame/build/CMakeFiles/CMakeScratch/TryCompile-igqqlu/CMakeFiles/edit_cache.dir
-C:/Users/21065/Desktop/hahaha/QtCreator/TankGame/build/CMakeFiles/CMakeScratch/TryCompile-igqqlu/CMakeFiles/rebuild_cache.dir

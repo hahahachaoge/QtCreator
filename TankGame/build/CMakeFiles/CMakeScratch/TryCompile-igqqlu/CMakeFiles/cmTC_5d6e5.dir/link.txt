@@ -1,3 +1,0 @@
-"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E rm -f CMakeFiles\cmTC_5d6e5.dir/objects.a
-C:\mingw\bin\ar.exe qc CMakeFiles\cmTC_5d6e5.dir/objects.a @CMakeFiles\cmTC_5d6e5.dir\objects1.rsp
-C:\mingw\bin\g++.exe  -v -Wl,-v -Wl,--whole-archive CMakeFiles\cmTC_5d6e5.dir/objects.a -Wl,--no-whole-archive -o cmTC_5d6e5.exe -Wl,--out-implib,libcmTC_5d6e5.dll.a -Wl,--major-image-version,0,--minor-image-version,0
